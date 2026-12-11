@@ -2,6 +2,7 @@
 # Telecom Customer 360° Analytics & Customer Retention Intelligence
 
 **Project author:** Yash Patel
+![Power BI Dashboard](Screenshot%202026-12-11%20113315.png)
 
 An end-to-end analytics portfolio project using the IBM Telco Customer Churn sample dataset. The project uses SQL, Python, and Power BI to examine customer churn, compare churn patterns across customer segments, build an exploratory churn-prediction baseline, and prepare customer groups for retention review.
 
