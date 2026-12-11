@@ -202,3 +202,6 @@ Please retain the dataset's original attribution and review the source repositor
 **Yash Patel**
 
 This is an individual portfolio project demonstrating practical use of SQL, Python, exploratory data analysis, baseline machine learning, and Power BI for a customer-retention business problem.
+
+## Dashboard Preview
+![Power BI Dashboard](Screenshot%202026-12-11%20113315.png)
